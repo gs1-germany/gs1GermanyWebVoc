@@ -36,9 +36,9 @@
       },
       "dc:lastModified": {
         "@type": "xsd:date",
-        "@value": "2026-10-20"
+        "@value": "2026-12-02"
       },
-      "owl:versionInfo": "0.1.15",
+      "owl:versionInfo": "0.1.16",
       "vann:preferredNamespacePrefix": "gs1de",
       "vann:preferredNamespaceUri": {
         "@id": "gs1de:"
@@ -3453,6 +3453,31 @@
       "rdfs:label": {
         "@language": "en",
         "@value": "Preferred Trading Currency"
+      },
+      "rdfs:range": {
+        "@id": "xsd:string"
+      },
+      "sw:term_status": "testing"
+    },
+    {
+      "@id": "gs1de:dennisTestAttribute",
+      "@type": [
+        "rdf:Property",
+        "owl:DatatypeProperty"
+      ],
+      "rdfs:comment": {
+        "@language": "en",
+        "@value": "Dennis Attribute for testing purposes"
+      },
+      "rdfs:domain": {
+        "@id": "gs1:Organization"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "gs1de:"
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Dennis Test Attribute"
       },
       "rdfs:range": {
         "@id": "xsd:string"
