@@ -38,7 +38,7 @@
         "@type": "xsd:date",
         "@value": "2026-12-22"
       },
-      "owl:versionInfo": "0.1.16",
+      "owl:versionInfo": "0.1.15",
       "vann:preferredNamespacePrefix": "gs1de",
       "vann:preferredNamespaceUri": {
         "@id": "gs1de:"
@@ -3480,6 +3480,57 @@
         "@id": "xsd:string"
       },
       "sw:term_status": "testing"
+    },
+    ,
+    {
+    "@id": "gs1de:academicTitle",
+    "@type": [
+        "rdf:Property",
+        "owl:DatatypeProperty"
+    ],
+    "rdfs:comment": {
+        "@language": "en",
+        "@value": "An honorific title placed before a person's name, such as Dr. or PhD."
+    },
+    "rdfs:domain": {
+        "@id": "gs1:ContactPerson"
+    },
+    "rdfs:isDefinedBy": {
+        "@id": "gs1de:"
+    },
+    "rdfs:label": {
+        "@language": "en",
+        "@value": "Contact Honorific Title"
+    },
+    "rdfs:range": {
+        "@id": "xsd:string"
+    },
+    "sw:term_status": "testing"
+    },
+    {
+    "@id": "gs1de:salutation",
+    "@type": [
+        "rdf:Property",
+        "owl:DatatypeProperty"
+    ],
+    "rdfs:comment": {
+        "@language": "en",
+        "@value": "A salutation placed before a person's name, such as Ms. or Mr."
+    },
+    "rdfs:domain": {
+        "@id": "gs1:ContactPerson"
+    },
+    "rdfs:isDefinedBy": {
+        "@id": "gs1de:"
+    },
+    "rdfs:label": {
+        "@language": "en",
+        "@value": "Contact Salutation"
+    },
+    "rdfs:range": {
+        "@id": "xsd:string"
+    },
+    "sw:term_status": "testing"
     },
     {
       "@id": "gs1de:ReferencedFileTypeCode",
@@ -10675,56 +10726,6 @@
       },
       "skos:prefLabel": "NON_FLAG",
       "sw:term_status": "testing"
-    },
-    {
-    "@id": "gs1de:academicTitle",
-    "@type": [
-        "rdf:Property",
-        "owl:DatatypeProperty"
-    ],
-    "rdfs:comment": {
-        "@language": "en",
-        "@value": "An honorific title placed before a person's name, such as Dr. or PhD."
-    },
-    "rdfs:domain": {
-        "@id": "gs1:ContactPerson"
-    },
-    "rdfs:isDefinedBy": {
-        "@id": "gs1de:"
-    },
-    "rdfs:label": {
-        "@language": "en",
-        "@value": "Contact Honorific Title"
-    },
-    "rdfs:range": {
-        "@id": "xs:string"
-    },
-    "sw:term_status": "testing"
-    },
-    {
-    "@id": "gs1de:salutation",
-    "@type": [
-        "rdf:Property",
-        "owl:DatatypeProperty"
-    ],
-    "rdfs:comment": {
-        "@language": "en",
-        "@value": "A salutation placed before a person's name, such as Ms. or Mr."
-    },
-    "rdfs:domain": {
-        "@id": "gs1:ContactPerson"
-    },
-    "rdfs:isDefinedBy": {
-        "@id": "gs1de:"
-    },
-    "rdfs:label": {
-        "@language": "en",
-        "@value": "Contact Salutation"
-    },
-    "rdfs:range": {
-        "@id": "xs:string"
-    },
-    "sw:term_status": "testing"
     }
   ]
 }
