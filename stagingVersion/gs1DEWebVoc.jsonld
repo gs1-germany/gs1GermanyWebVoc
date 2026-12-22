@@ -544,19 +544,19 @@
       ],
       "rdfs:comment": {
         "@language": "en",
-        "@value": ""
+        "@value": "A natural person acting as a business contact for an organisation or location."
       },
       "rdfs:isDefinedBy": {
         "@id": "gs1de:"
       },
       "rdfs:label": {
         "@language": "en",
-        "@value": "A natural person acting as a business contact for an organisation or location."
+        "@value": "Contact Person"
       },
       "rdfs:subClassOf": {
         "@id": "gs1:ContactPoint"
       },
-      "sw:term_status": "stable"
+      "sw:term_status": "testing"
     },
     {
       "@id": "gs1de:masterDataAvailableFor",
